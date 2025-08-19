@@ -1,0 +1,43 @@
+
+.navbar-collapse{
+    align-items: center;
+    justify-content: space-between;
+}
+.bi-instagram{
+    font-size: 170%;
+}
+.nav-link{
+    padding-left: 4px !important;
+    color: black !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+}
+.my-custom-color {
+    color:red !important;
+}
+.btn-success{
+    margin-right: 15px;
+}
+.btn-light{
+    border-color: #00000014 !important;
+}
+.modal-body{
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+}
+.col-form-label{
+    color: black;
+    font-weight: 500;
+}
+.titulo{
+    font-size: 30px;
+    font-weight: 600;
+}
+.cantidad{
+    font-size: 18px;
+    font-weight: 500;
+    color: rgb(105, 99, 99);
+}
+.div-imagen  img {
+    width: 100%;
+}
